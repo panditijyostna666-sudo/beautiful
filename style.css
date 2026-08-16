@@ -1,0 +1,186 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    width: 100%;
+    height: 100vh;
+    overflow: hidden;
+
+    font-family: Georgia, serif;
+
+    background: linear-gradient(
+        135deg,
+        #240014,
+        #650035,
+        #a00058,
+        #300018
+    );
+
+    color: white;
+}
+
+.story {
+    width: 100%;
+    height: 100vh;
+
+    position: relative;
+    overflow: hidden;
+}
+
+.page {
+    position: absolute;
+
+    top: 0;
+    left: 0;
+
+    width: 100%;
+    height: 100vh;
+
+    display: none;
+
+    justify-content: center;
+    align-items: center;
+
+    flex-direction: column;
+
+    text-align: center;
+
+    padding: 30px;
+}
+
+.page.active {
+    display: flex;
+}
+
+.page h1 {
+    font-size: 55px;
+
+    margin-bottom: 25px;
+
+    text-shadow:
+        0 0 10px #ff69b4,
+        0 0 25px #ff1493;
+}
+
+.page p {
+    max-width: 750px;
+
+    font-size: 22px;
+
+    line-height: 1.8;
+
+    margin-bottom: 20px;
+
+    color: #ffe5f1;
+}
+
+.date {
+    font-size: 20px;
+
+    font-style: italic;
+
+    margin: 20px 0 30px;
+
+    color: #ffd1e6;
+}
+
+button {
+    border: none;
+
+    padding: 15px 38px;
+
+    border-radius: 30px;
+
+    background: #ff1493;
+
+    color: white;
+
+    font-size: 18px;
+
+    cursor: pointer;
+
+    box-shadow: 0 0 20px #ff1493;
+
+    transition: 0.3s;
+}
+
+button:hover {
+    transform: scale(1.1);
+}
+
+.final h1 {
+    font-size: 65px;
+}
+
+.big-heart {
+    font-size: 100px;
+
+    animation: beat 1.2s infinite;
+}
+
+@keyframes beat {
+    50% {
+        transform: scale(1.2);
+    }
+}
+
+.heart {
+    position: absolute;
+
+    bottom: -50px;
+
+    font-size: 30px;
+
+    animation: float 7s linear infinite;
+
+    pointer-events: none;
+}
+
+.heart:nth-of-type(2) {
+    left: 20%;
+    animation-delay: 2s;
+}
+
+.heart:nth-of-type(3) {
+    left: 50%;
+    animation-delay: 4s;
+}
+
+.heart:nth-of-type(4) {
+    left: 80%;
+    animation-delay: 1s;
+}
+
+@keyframes float {
+    from {
+        transform: translateY(0);
+        opacity: 0;
+    }
+
+    20% {
+        opacity: 1;
+    }
+
+    to {
+        transform: translateY(-110vh);
+        opacity: 0;
+    }
+}
+
+@media (max-width: 600px) {
+
+    .page h1 {
+        font-size: 36px;
+    }
+
+    .page p {
+        font-size: 18px;
+    }
+
+    .final h1 {
+        font-size: 40px;
+    }
+}

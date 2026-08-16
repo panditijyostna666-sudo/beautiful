@@ -1,0 +1,535 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Our Love Story ❤️</title>
+
+    <link rel="stylesheet" href="style.css">
+
+    <style>
+
+        /* =========================================
+           COMMON PAGE SETTINGS
+        ========================================= */
+
+        .page {
+            background-size: cover !important;
+            background-position: center !important;
+            background-repeat: no-repeat !important;
+
+            position: relative;
+            overflow: hidden;
+        }
+
+        /* Dark transparent layer over pictures */
+        .page::before {
+            content: "";
+            position: absolute;
+            inset: 0;
+
+            background: rgba(0, 0, 0, 0.28);
+
+            z-index: 0;
+        }
+
+        /* Keep content above background */
+        .page > * {
+            position: relative;
+            z-index: 2;
+        }
+
+
+        /* =========================================
+           PAGE 1
+        ========================================= */
+
+        .page1 {
+            background-image:
+                linear-gradient(
+                    rgba(20, 0, 30, 0.20),
+                    rgba(20, 0, 30, 0.35)
+                ),
+                url("page1.png") !important;
+        }
+
+
+        /* =========================================
+           PAGE 2
+        ========================================= */
+
+        .page2 {
+            background-image:
+                linear-gradient(
+                    rgba(20, 0, 30, 0.20),
+                    rgba(20, 0, 30, 0.35)
+                ),
+                url("page2.png") !important;
+        }
+
+
+        /* =========================================
+           PAGE 3
+        ========================================= */
+
+        .page3 {
+            background-image:
+                linear-gradient(
+                    rgba(20, 0, 30, 0.20),
+                    rgba(20, 0, 30, 0.35)
+                ),
+                url("page3.png") !important;
+        }
+
+
+        /* =========================================
+           PAGE 4
+        ========================================= */
+
+        .page4 {
+            background-image:
+                linear-gradient(
+                    rgba(20, 0, 30, 0.20),
+                    rgba(20, 0, 30, 0.35)
+                ),
+                url("page4.png") !important;
+        }
+
+
+        /* =========================================
+           PAGE 5
+        ========================================= */
+
+        .page5 {
+            background-image:
+                linear-gradient(
+                    rgba(20, 0, 30, 0.20),
+                    rgba(20, 0, 30, 0.35)
+                ),
+                url("page5.png") !important;
+        }
+
+
+        /* =========================================
+           PAGE 6
+        ========================================= */
+
+        .page6 {
+            background-image:
+                linear-gradient(
+                    rgba(20, 0, 30, 0.20),
+                    rgba(20, 0, 30, 0.35)
+                ),
+                url("page6.png") !important;
+        }
+
+
+        /* =========================================
+           PAGE 7
+        ========================================= */
+
+        .page7 {
+            background-image:
+                linear-gradient(
+                    rgba(20, 0, 30, 0.20),
+                    rgba(20, 0, 30, 0.40)
+                ),
+                url("page7.png") !important;
+        }
+
+
+        /* =========================================
+           FINAL PAGE ❤️
+        ========================================= */
+
+        .final {
+            background-image:
+                linear-gradient(
+                    rgba(30, 0, 35, 0.20),
+                    rgba(30, 0, 35, 0.45)
+                ),
+                url("final.png") !important;
+
+            background-size: cover !important;
+            background-position: center !important;
+            background-repeat: no-repeat !important;
+
+            display: flex;
+            align-items: center;
+            justify-content: center;
+
+            text-align: center;
+        }
+
+
+        /* Final page content */
+
+        .final-content {
+            position: relative;
+            z-index: 5;
+
+            padding: 30px;
+            max-width: 700px;
+
+            animation: finalAppear 2s ease;
+        }
+
+
+        .final-content h1 {
+            font-size: 42px;
+
+            margin-bottom: 25px;
+
+            color: white;
+
+            text-shadow:
+                0 0 10px #ff4f91,
+                0 0 20px #ff4f91,
+                0 0 40px #ff4f91;
+        }
+
+
+        .final-content p {
+            font-size: 20px;
+
+            line-height: 1.7;
+
+            color: white;
+
+            text-shadow:
+                0 2px 5px black;
+        }
+
+
+        .final-content strong {
+            display: block;
+
+            margin-top: 20px;
+
+            font-size: 22px;
+
+            color: #fff;
+
+            text-shadow:
+                0 0 10px #ff4f91,
+                0 0 20px #ff4f91;
+        }
+
+
+        /* Final animation */
+
+        @keyframes finalAppear {
+
+            from {
+                opacity: 0;
+                transform: scale(0.85);
+            }
+
+            to {
+                opacity: 1;
+                transform: scale(1);
+            }
+
+        }
+
+    </style>
+
+</head>
+
+
+<body>
+
+
+<div class="story">
+
+
+    <!-- =========================================
+         PAGE 1
+    ========================================== -->
+
+    <div class="page page1 active">
+
+        <h1>
+            I Have Something to Tell You... ❤️
+        </h1>
+
+        <p>
+            There is something special<br>
+            I have been wanting to tell you...
+        </p>
+
+        <button onclick="nextPage()">
+            Click Me ❤️
+        </button>
+
+    </div>
+
+
+
+    <!-- =========================================
+         PAGE 2
+    ========================================== -->
+
+    <div class="page page2">
+
+        <h1>
+            My Heart Chose You ❤️
+        </h1>
+
+        <p>
+            On June 09, 2020,<br>
+            I finally found the courage to tell you<br>
+            what was in my heart.
+        </p>
+
+        <p>
+            I wanted you in my life. ❤️
+        </p>
+
+        <div class="date">
+            June 09, 2020
+        </div>
+
+        <button onclick="nextPage()">
+            Next ❤️
+        </button>
+
+    </div>
+
+
+
+    <!-- =========================================
+         PAGE 3
+    ========================================== -->
+
+    <div class="page page3">
+
+        <h1>
+            You Said Yes... 💕
+        </h1>
+
+        <p>
+            And then came the moment<br>
+            that changed our story forever.
+        </p>
+
+        <p>
+            You accepted my love,<br>
+            and our beautiful journey began. ❤️
+        </p>
+
+        <div class="date">
+            June 12, 2020
+        </div>
+
+        <button onclick="nextPage()">
+            Next ❤️
+        </button>
+
+    </div>
+
+
+
+    <!-- =========================================
+         PAGE 4
+    ========================================== -->
+
+    <div class="page page4">
+
+        <h1>
+            Our First Kiss... 💋❤️
+        </h1>
+
+        <p>
+            Our first kiss on the terrace of the church
+            became one of the most unforgettable memories
+            of my life.
+        </p>
+
+        <p>
+            One little moment,<br>
+            but a forever memory in my heart. 💕
+        </p>
+
+        <div class="date">
+            November 01, 2021
+        </div>
+
+        <button onclick="nextPage()">
+            Next ❤️
+        </button>
+
+    </div>
+
+
+
+    <!-- =========================================
+         PAGE 5
+    ========================================== -->
+
+    <div class="page page5">
+
+        <h1>
+            My Birthday Surprise 🎂❤️
+        </h1>
+
+        <p>
+            You brought a cake for my birthday,
+            and that little surprise made me so happy.
+        </p>
+
+        <p>
+            It was our first celebration together,
+            and I will always treasure that memory. 💕
+        </p>
+
+        <div class="date">
+            November 09, 2023
+        </div>
+
+        <button onclick="nextPage()">
+            Next ❤️
+        </button>
+
+    </div>
+
+
+
+    <!-- =========================================
+         PAGE 6
+    ========================================== -->
+
+    <div class="page page6">
+
+        <h1>
+            The Day We Finally Met 🤍
+        </h1>
+
+        <p>
+            August 29, 2023...
+        </p>
+
+        <p>
+            After sharing so many memories,
+            we finally met in person for the first time.
+            Seeing you in front of me made that day unforgettable. ❤️
+        </p>
+
+        <div class="date">
+            August 29, 2023
+        </div>
+
+        <button onclick="nextPage()">
+            Next ❤️
+        </button>
+
+    </div>
+
+
+
+    <!-- =========================================
+         PAGE 7
+    ========================================== -->
+
+    <div class="page page7">
+
+        <h1>
+            Thank You For Loving Me ❤️
+        </h1>
+
+        <p>
+            You have cared for me in so many little ways,
+            loved me more than I sometimes realized,
+            and stayed beside me through so many moments.
+        </p>
+
+        <p>
+            Every little thing you did made me feel
+            special, safe, and loved.
+        </p>
+
+        <p>
+            You are not just a part of my memories...
+            <br><br>
+
+            <strong>
+                You are one of the most beautiful
+                chapters of my life. ❤️
+            </strong>
+        </p>
+
+        <button onclick="nextPage()">
+            One Last Thing... 💕
+        </button>
+
+    </div>
+
+
+
+    <!-- =========================================
+         FINAL PAGE ❤️
+    ========================================== -->
+
+    <div class="page final">
+
+        <div class="final-content">
+
+            <h1>
+                I LOVE YOU DINESH ❤️
+            </h1>
+
+            <p>
+                Thank you for being a beautiful part
+                of my story and my life. 💕
+            </p>
+
+            <p>
+                From friendship to love,<br>
+                from memories to moments...
+            </p>
+
+            <strong>
+                Every chapter with you is special. ❤️
+            </strong>
+
+        </div>
+
+    </div>
+
+
+</div>
+
+
+
+<!-- =========================================
+     FLOATING HEARTS
+========================================== -->
+
+<div class="heart">
+    ❤️
+</div>
+
+<div class="heart">
+    💕
+</div>
+
+<div class="heart">
+    💗
+</div>
+
+<div class="heart">
+    💖
+</div>
+
+
+
+<!-- =========================================
+     JAVASCRIPT
+========================================== -->
+
+<script src="script.js"></script>
+
+
+</body>
+</html>
